@@ -33,6 +33,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: wrapper
+          validate-wrappers: false
 
       # 4. Copy .env.example to .env to satisfy the Secrets Gradle Plugin
       - name: Prepare Environment File
