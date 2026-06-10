@@ -1,0 +1,8 @@
+{
+  "name": "nova-ai-assistant",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo 'Android build is managed by gradle'",
+    "lint": "echo 'Android lint'"
+  }
+}

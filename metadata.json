@@ -1,0 +1,6 @@
+{
+  "name": "Nova AI Assistant",
+  "description": "A high-performance Gemini-powered AI Companion and Assistant featuring live streaming, local history persistence, and styled custom themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
